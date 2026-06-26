@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get Involved | Venture Colorado</title>
+  <meta name="description" content="Volunteer with Venture Colorado — attend public meetings, produce voter guides, and help shape civic life in the Pikes Peak region.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@400;500;600;700&family=Raleway:wght@300;400;500&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><img src="images/logo.png" alt="Venture Colorado"></a>
+    <button class="mobile-toggle" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="nav-links">
+      <a href="donate.html" class="nav-cta">Donate</a>
+      <a href="get-involved.html" class="nav-cta">Get involved</a>
+    </div>
+  </div>
+</nav>
+<section class="vol-sec" id="volunteer">
+  <div class="vol-inner">
+    <div class="sec-eyebrow">Get involved</div>
+    <div class="sec-title">Volunteer</div>
+    <p class="sec-desc">Attend public meetings, help produce voter guides, organize forums, or bring your skills to the team.</p>
+    <form name="volunteer" method="POST" netlify>
+      <input type="hidden" name="form-name" value="volunteer">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="first">First name</label>
+          <input class="form-input" type="text" id="first" name="first" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="last">Last name</label>
+          <input class="form-input" type="text" id="last" name="last" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="email">Email</label>
+        <input class="form-input" type="email" id="email" name="email" required>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="help">How would you like to help?</label>
+        <select class="form-select" id="help" name="help" required>
+          <option value="">Select one&hellip;</option>
+          <option value="voter-guides">Help produce voter guides</option>
+          <option value="public-meetings">Attend public meetings</option>
+          <option value="community-forums">Organize community forums</option>
+          <option value="research">Research &amp; writing</option>
+          <option value="social-media">Social media &amp; outreach</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="message">Message <span class="opt-label">(optional)</span></label>
+        <textarea class="form-textarea" id="message" name="message"></textarea>
+      </div>
+      <div class="form-submit">
+        <button class="btn btn-primary" type="submit">Send it &rarr;</button>
+      </div>
+    </form>
+  </div>
+</section>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo"><img src="images/logo.png" alt="Venture Colorado"></div>
+    <div class="footer-links">
+      <a href="donate.html">Donate</a>
+      <a href="get-involved.html">Get involved</a>
+    </div>
+    <div class="footer-legal">
+      &copy; 2026 Venture Colorado. A 501(c)(4) social welfare organization serving the Pikes Peak region and the Front Range.
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
